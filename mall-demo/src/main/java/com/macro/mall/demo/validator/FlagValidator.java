@@ -12,7 +12,7 @@ import java.lang.annotation.*;
 @Target({ElementType.FIELD,ElementType.PARAMETER})
 @Constraint(validatedBy = FlagValidatorClass.class)
 public @interface FlagValidator {
-    String[] values() default {};
+    String[] value() default {};
 
     String message() default "flag is not found";
 

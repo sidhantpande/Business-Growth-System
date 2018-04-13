@@ -22,10 +22,10 @@ public class PmsBrandDto {
     @Min(value = 0, message = "排序最小为0")
     private Integer sort;
     @ApiModelProperty(value = "是否为厂家制造商")
-    @FlagValidator(values = {"0","1"}, message = "厂家状态不正确")
+    @FlagValidator(value = {"0","1"}, message = "厂家状态不正确")
     private Integer factoryStatus;
     @ApiModelProperty(value = "是否进行显示")
-    @FlagValidator(values = {"0","1"}, message = "显示状态不正确")
+    @FlagValidator(value = {"0","1"}, message = "显示状态不正确")
     private Integer showStatus;
     @ApiModelProperty(value = "品牌logo")
     private String logo;
