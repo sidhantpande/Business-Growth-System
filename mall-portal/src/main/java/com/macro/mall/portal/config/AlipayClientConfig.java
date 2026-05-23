@@ -6,10 +6,10 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * @auther macrozheng
+ * @auther sidhantpande
  * @description 支付宝请求客户端配置
  * @date 2023/9/8
- * @github https://github.com/macrozheng
+ * @github https://github.com/sidhantpande
  */
 @Configuration
 public class AlipayClientConfig {

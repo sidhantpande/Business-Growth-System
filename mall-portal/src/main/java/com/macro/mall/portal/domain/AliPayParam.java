@@ -5,10 +5,10 @@ import lombok.Data;
 import java.math.BigDecimal;
 
 /**
- * @auther macrozheng
+ * @auther sidhantpande
  * @description 支付宝支付请求参数
  * @date 2023/9/8
- * @github https://github.com/macrozheng
+ * @github https://github.com/sidhantpande
  */
 @Data
 public class AliPayParam {
